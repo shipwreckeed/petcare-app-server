@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Veterinaria",
+    "descripcion": "Consultas, vacunas y controles"
+  },
+  {
+    "nombre": "Peluquería",
+    "descripcion": "Baño, corte y uñas"
+  },
+  {
+    "nombre": "Paseo",
+    "descripcion": "Paseadores por horas o paquetes"
+  },
+  {
+    "nombre": "Cuidado temporal",
+    "descripcion": "Guardería y hospedaje"
+  }
+]

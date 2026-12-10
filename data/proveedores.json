@@ -1,0 +1,336 @@
+[
+  {
+    "categoria": "Peluquería",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "down-store",
+    "nombre": "Down Store",
+    "rating": 3,
+    "barrio": "Riomar",
+    "servicios": [
+      {
+        "id": "v1",
+        "nombre": "Baño medicado",
+        "precio": 20000,
+        "duracion": "45 min"
+      },
+      {
+        "id": "v2",
+        "nombre": "Baño y corte",
+        "precio": 35000,
+        "duracion": "1 h 30 min"
+      },
+      {
+        "id": "v3",
+        "nombre": "Corte de uñas",
+        "precio": 10000,
+        "duracion": "15 min"
+      }
+    ]
+  },
+  {
+    "categoria": "Peluquería",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "fank-store",
+    "nombre": "Fank Store",
+    "rating": 4,
+    "barrio": "Alto Prado",
+    "servicios": [
+      {
+        "id": "fank-store-1",
+        "nombre": "Corte de uñas",
+        "precio": 15000,
+        "duracion": "45 min"
+      }
+    ]
+  },
+  {
+    "categoria": "Peluquería",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "can-glamour",
+    "nombre": "Can Glamour",
+    "rating": 3.4,
+    "barrio": "Las Delicias",
+    "servicios": [
+      {
+        "id": "can-glamour-1",
+        "nombre": "Baño básico",
+        "precio": 18000,
+        "duracion": "45 min"
+      }
+    ]
+  },
+  {
+    "categoria": "Peluquería",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "pet-store",
+    "nombre": "Pet Store",
+    "rating": 4.5,
+    "barrio": "El Prado",
+    "servicios": [
+      {
+        "id": "pet-store-1",
+        "nombre": "Baño y corte",
+        "precio": 23000,
+        "duracion": "45 min"
+      }
+    ]
+  },
+  {
+    "categoria": "Peluquería",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "peludos-co",
+    "nombre": "Peludos & Co.",
+    "rating": 4.2,
+    "barrio": "Boston",
+    "servicios": [
+      {
+        "id": "peludos-co-1",
+        "nombre": "Deslanado",
+        "precio": 38000,
+        "duracion": "45 min"
+      }
+    ]
+  },
+  {
+    "categoria": "Peluquería",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "huellitas-spa",
+    "nombre": "Huellitas Spa",
+    "rating": 4.8,
+    "barrio": "Villa Country",
+    "servicios": [
+      {
+        "id": "huellitas-spa-1",
+        "nombre": "Baño completo raza grande",
+        "precio": 45000,
+        "duracion": "45 min"
+      }
+    ]
+  },
+  {
+    "categoria": "Veterinaria",
+    "totalOpiniones": 12,
+    "registrado": "28/02/2026",
+    "descripcion": "Peluquería canina y felina con más de 5 años en el barrio Riomar. Atendemos con cita previa y usamos productos hipoalergénicos.",
+    "profesional": "Margarita López",
+    "telefonos": "+57 315 839 2215 · 601 555 2348",
+    "direccion": "Cra. 51B #79-120, Riomar, Barranquilla",
+    "horario": "Lun–Sáb 8:00–18:00 · Dom 9:00–13:00",
+    "correo": "No especificado",
+    "opiniones": [
+      {
+        "id": "o1",
+        "autor": "Laura P.",
+        "estrellas": 4,
+        "fecha": "30/10/2026",
+        "texto": "Buen baño y trato amable. La espera fue de 15 minutos más de lo que dijeron."
+      },
+      {
+        "id": "o2",
+        "autor": "Carlos M.",
+        "estrellas": 2,
+        "fecha": "18/10/2026",
+        "texto": "Me atendieron tarde aunque tenía cita."
+      },
+      {
+        "id": "o3",
+        "autor": "Daniela R.",
+        "estrellas": 3,
+        "fecha": "02/10/2026",
+        "texto": "El lugar es limpio y Margarita conoce bien a los perros nerviosos."
+      }
+    ],
+    "id": "clinica-vet-norte",
+    "nombre": "Clínica Vet Norte",
+    "rating": 4.6,
+    "barrio": "Alto Prado",
+    "servicios": [
+      {
+        "id": "clinica-vet-norte-1",
+        "nombre": "Consulta general",
+        "precio": 50000,
+        "duracion": "45 min"
+      }
+    ]
+  }
+]

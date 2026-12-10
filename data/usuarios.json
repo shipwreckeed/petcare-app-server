@@ -1,0 +1,38 @@
+[
+  {
+    "id": "u1",
+    "nombre": "Andrea Bermúdez",
+    "email": "andrea@petcare.com",
+    "passwordHash": "$2a$10$SzwQw3MDg4qROaA4hwAJ5u3kY/LjOgbNSPfVVxnCnxTHvfW.YzVUa",
+    "rol": "propietario"
+  },
+  {
+    "id": "u2",
+    "nombre": "Julián Ortega",
+    "email": "julian@petcare.com",
+    "passwordHash": "$2a$10$SzwQw3MDg4qROaA4hwAJ5u3kY/LjOgbNSPfVVxnCnxTHvfW.YzVUa",
+    "rol": "propietario"
+  },
+  {
+    "id": "u3",
+    "nombre": "Sofía Herrera",
+    "email": "sofia@petcare.com",
+    "passwordHash": "$2a$10$SzwQw3MDg4qROaA4hwAJ5u3kY/LjOgbNSPfVVxnCnxTHvfW.YzVUa",
+    "rol": "propietario"
+  },
+  {
+    "id": "u4",
+    "nombre": "Mateo Ríos",
+    "email": "mateo@petcare.com",
+    "passwordHash": "$2a$10$SzwQw3MDg4qROaA4hwAJ5u3kY/LjOgbNSPfVVxnCnxTHvfW.YzVUa",
+    "rol": "propietario"
+  },
+  {
+    "id": "u5",
+    "nombre": "Margarita López",
+    "email": "margarita@petcare.com",
+    "passwordHash": "$2a$10$SzwQw3MDg4qROaA4hwAJ5u3kY/LjOgbNSPfVVxnCnxTHvfW.YzVUa",
+    "rol": "proveedor",
+    "proveedorId": "down-store"
+  }
+]
